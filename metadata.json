@@ -1,0 +1,6 @@
+{
+  "name": "Vishu GFX Portfolio",
+  "description": "A luxury modern digital portfolio website for Vishu GFX, featuring smooth scrolling, interactive cards, and elegant dark aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
